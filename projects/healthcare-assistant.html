@@ -1,20 +1,179 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Agentic Healthcare Assistant project by Arvika."><title>Agentic Healthcare Assistant — Arvika</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../style.css"></head><body>
-<header class="site-header"><nav class="nav container"><a class="brand" href="../index.html">arvika<span>.</span></a><div class="nav-links"><a href="../index.html#projects">All projects</a><a class="nav-cta" href="../index.html#contact">Get in touch ↗</a></div></nav></header>
-<main class="detail-page container"><a class="back-link" href="../index.html#projects">← Back to projects</a><p class="section-kicker">PROJECT 01 / HEALTHCARE AI</p><h1>Agentic Healthcare<br><span>Assistant.</span></h1><p class="detail-lead">An exploration of an AI assistant for healthcare workflows, with an emphasis on appointment scheduling and patient information retrieval.</p><div class="detail-banner healthcare-visual"><div class="visual-window"><div class="window-top"><span></span><span></span><span></span><b>care.assist</b></div><div class="visual-content"><div class="visual-label">HEALTHCARE WORKFLOW</div><div class="visual-title">How can I help today?</div><div class="visual-line line-wide"></div><div class="visual-line"></div><div class="visual-pills"><i>Appointments</i><i>Patient lookup</i></div></div></div></div>
-<div class="detail-columns"><section><h2>Overview</h2><p>This project explores how agent orchestration and retrieval-augmented generation can support common administrative healthcare tasks. The initial concept includes a conversational interface, appointment scheduling workflows and patient-record lookup.</p><h2>Areas of exploration</h2><ul><li>Conversational appointment scheduling workflows.</li><li>Retrieval of relevant patient information from approved data sources.</li><li>Agent orchestration and tool use.</li><li>A Streamlit-based user interface.</li></ul><h2>Responsible use</h2><p>This is a software project exploration, not a clinical decision-making system. Any real deployment would need appropriate privacy, consent, security, access-control and clinical governance safeguards. Do not use it with real patient data without those safeguards.</p></section><aside class="detail-sidebar"><h3>Project details</h3><p><b>Status</b><br>Exploration / prototype</p><p><b>Technologies under consideration</b><br>LangGraph · RAG · Streamlit</p><p><b>Repository</b><br><span class="muted">Add the public GitHub URL when available.</span></p></aside></div></main>
-<footer class="footer"><div class="container footer-inner"><a class="brand" href="../index.html">arvika<span>.</span></a><p>© <span id="year"></span> Arvika.</p><a class="back-top" href="../index.html#projects">All projects ↑</a></div></footer><script src="../script.js"></script></body></html>
-<section class="live-demo">
-  <h2>Try the Live Demo</h2>
-  <p>
-    Explore the Agentic Healthcare Assistant
-    through the interactive Streamlit application.
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Agentic Healthcare Assistant project by Arvika.">
+
+  <title>Agentic Healthcare Assistant — Arvika</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="../index.html">arvika<span>.</span></a>
+
+    <div class="nav-links">
+      <a href="../index.html#projects">All projects</a>
+      <a class="nav-cta" href="../index.html#contact">Get in touch ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main class="detail-page container">
+
+  <a class="back-link" href="../index.html#projects">← Back to projects</a>
+
+  <p class="section-kicker">PROJECT 01 / HEALTHCARE AI</p>
+
+  <h1>Agentic Healthcare<br><span>Assistant.</span></h1>
+
+  <p class="detail-lead">
+    An exploration of an AI assistant for healthcare workflows,
+    with an emphasis on appointment scheduling and patient
+    information retrieval.
   </p>
 
-  <a
-    href="https://agentic-healthcare-assistant-fx2cr7u7f8uscxamx4ueuh.streamlit.app/"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="launch-button">
-    🚀 Launch Live App
-  </a>
-</section>
+  <div class="detail-banner healthcare-visual">
+    <div class="visual-window">
+      <div class="window-top">
+        <span></span>
+        <span></span>
+        <span></span>
+        <b>care.assist</b>
+      </div>
+
+      <div class="visual-content">
+        <div class="visual-label">HEALTHCARE WORKFLOW</div>
+        <div class="visual-title">How can I help today?</div>
+        <div class="visual-line line-wide"></div>
+        <div class="visual-line"></div>
+
+        <div class="visual-pills">
+          <i>Appointments</i>
+          <i>Patient lookup</i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-columns">
+
+    <section>
+      <h2>Overview</h2>
+
+      <p>
+        This project explores how agent orchestration and
+        retrieval-augmented generation can support common
+        administrative healthcare tasks. The initial concept
+        includes a conversational interface, appointment
+        scheduling workflows and patient-record lookup.
+      </p>
+
+      <h2>Areas of exploration</h2>
+
+      <ul>
+        <li>Conversational appointment scheduling workflows.</li>
+        <li>Retrieval of relevant patient information from approved data sources.</li>
+        <li>Agent orchestration and tool use.</li>
+        <li>A Streamlit-based user interface.</li>
+      </ul>
+
+      <h2>Responsible use</h2>
+
+      <p>
+        This is a software project exploration, not a clinical
+        decision-making system. Any real deployment would need
+        appropriate privacy, consent, security, access-control
+        and clinical governance safeguards. Do not use it with
+        real patient data without those safeguards.
+      </p>
+    </section>
+
+    <aside class="detail-sidebar">
+      <h3>Project details</h3>
+
+      <p>
+        <b>Status</b><br>
+        Exploration / prototype
+      </p>
+
+      <p>
+        <b>Technologies under consideration</b><br>
+        LangGraph · RAG · Streamlit
+      </p>
+
+      <p>
+        <b>Repository</b><br>
+        <span class="muted">Add the public GitHub URL when available.</span>
+      </p>
+    </aside>
+
+  </div>
+
+  <!-- LIVE STREAMLIT DEMO -->
+  <section class="live-demo" style="
+    margin: 60px 0;
+    padding: 40px 20px;
+    background: #f7f9fc;
+    border-radius: 16px;
+    text-align: center;
+  ">
+
+    <h2>Try the Live Demo</h2>
+
+    <p>
+      Explore the Agentic Healthcare Assistant
+      through the interactive Streamlit application.
+    </p>
+
+    <a
+      href="https://agentic-healthcare-assistant-fx2cr7u7f8uscxamx4ueuh.streamlit.app/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="launch-button"
+      style="
+        display: inline-block;
+        margin-top: 18px;
+        padding: 15px 28px;
+        background: #2563eb;
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: 700;
+      "
+    >
+      🚀 Launch Live App
+    </a>
+
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+
+    <a class="brand" href="../index.html">arvika<span>.</span></a>
+
+    <p>© <span id="year"></span> Arvika.</p>
+
+    <a class="back-top" href="../index.html#projects">
+      All projects ↑
+    </a>
+
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+
+</body>
+</html>
